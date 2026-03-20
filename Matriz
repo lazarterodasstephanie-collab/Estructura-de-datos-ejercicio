@@ -3,7 +3,8 @@ using namespace std;
 
 int main() {
     int n;
-
+// Programa que crea una matriz con 0 en la diagonal y 1 en el resto
+//ESTUDIANTE: Lazarte Stephanie 
     cout << "Ingresa n para la matriz: ";
     cin >> n;
 
